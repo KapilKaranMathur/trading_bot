@@ -1,0 +1,16 @@
+# Environment variables (Sensitive)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Logs
+logs/*.log
+!logs/.gitkeep
+
+# OS
+.DS_Store
