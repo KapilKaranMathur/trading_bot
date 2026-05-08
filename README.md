@@ -116,3 +116,4 @@ trading_bot/
 ## 📝 License
 
 MIT
+# trading_bot
